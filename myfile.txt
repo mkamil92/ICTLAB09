@@ -1,1 +1,2 @@
 "Hello today we are learning GitHub" 
+"Hi I changed text file on github"
